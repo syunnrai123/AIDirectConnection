@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .glyph { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 15px; font-weight: 700; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+    </style>
+    <symbol id="tongyi" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#6157e8"/><text class="glyph" x="16" y="16.5">通</text></symbol>
+    <symbol id="wenxin" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#2457ff"/><text class="glyph" x="16" y="16.5">文</text></symbol>
+    <symbol id="doubao" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#2f6bff"/><text class="glyph" x="16" y="16.5">豆</text></symbol>
+    <symbol id="kimi" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#171717"/><text class="glyph" x="16" y="16.5">K</text></symbol>
+    <symbol id="deepseek" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#4d6bfe"/><text class="glyph" x="16" y="16.5" style="font-size:13px">DS</text></symbol>
+    <symbol id="zhipu" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#1f5eff"/><text class="glyph" x="16" y="16.5">智</text></symbol>
+    <symbol id="yuanbao" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#1677ff"/><text class="glyph" x="16" y="16.5">元</text></symbol>
+    <symbol id="xinghuo" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#0a84ff"/><text class="glyph" x="16" y="16.5">星</text></symbol>
+    <symbol id="chatgpt" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#10a37f"/><text class="glyph" x="16" y="16.5" style="font-size:13px">AI</text></symbol>
+    <symbol id="claude" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#d97757"/><text class="glyph" x="16" y="16.5">C</text></symbol>
+    <symbol id="gemini" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#4285f4"/><text class="glyph" x="16" y="16.5">G</text></symbol>
+    <symbol id="copilot" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#0f6cbd"/><text class="glyph" x="16" y="16.5">M</text></symbol>
+    <symbol id="grok" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#171717"/><text class="glyph" x="16" y="16.5">X</text></symbol>
+    <symbol id="perplexity" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#20808d"/><text class="glyph" x="16" y="16.5">P</text></symbol>
+    <symbol id="mistral" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#ff7000"/><text class="glyph" x="16" y="16.5">M</text></symbol>
+    <symbol id="poe" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#6c5ce7"/><text class="glyph" x="16" y="16.5">P</text></symbol>
+  </defs>
+</svg>

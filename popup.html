@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN" data-zcode-design>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 官网直达</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup-loader.js"></script>
+</head>
+<body>
+  <header class="app-header" data-od-id="header">
+    <div class="brand-lockup">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="3" y="3" width="34" height="34" rx="11"></rect>
+        <path d="M12 27V13h10a5 5 0 0 1 0 10h-6"></path>
+        <path d="m23 23 5 5"></path>
+      </svg>
+      <div>
+        <h1>AI 官网直达</h1>
+        <p>常用 AI 网站，按你的顺序排列</p>
+      </div>
+    </div>
+    <button id="manage-toggle" class="manage-button" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 7h16M4 17h16"></path>
+        <circle cx="9" cy="7" r="2"></circle>
+        <circle cx="15" cy="17" r="2"></circle>
+      </svg>
+      <span>管理</span>
+    </button>
+  </header>
+
+  <main id="content">
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    <p id="manage-help" class="manage-help" hidden>拖动左侧手柄或使用箭头排序；关闭开关后，入口仅在普通视图隐藏。</p>
+    <div id="categories" class="categories"></div>
+
+    <section id="empty-state" class="empty-state" data-od-id="empty-state" hidden>
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="7" y="10" width="34" height="28" rx="8"></rect>
+        <path d="M16 19h16M16 25h10M16 31h7"></path>
+      </svg>
+      <h2>暂时没有可见入口</h2>
+      <p>点击“管理”，重新开启网站图标与入口。</p>
+      <button id="empty-manage" class="primary-button" type="button">进入管理</button>
+    </section>
+  </main>
+
+  <dialog id="entry-dialog" aria-labelledby="entry-dialog-title">
+    <form id="entry-form" novalidate>
+      <div class="dialog-header">
+        <div>
+          <p class="dialog-eyebrow">自定义入口</p>
+          <h2 id="entry-dialog-title">添加 AI 网站</h2>
+        </div>
+        <button id="close-entry-dialog" class="icon-button" type="button" aria-label="关闭">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+        </button>
+      </div>
+
+      <div class="field">
+        <label for="entry-name">网站名称</label>
+        <input id="entry-name" name="name" type="text" maxlength="40" required autocomplete="off" aria-describedby="entry-error">
+      </div>
+
+      <div class="field">
+        <label for="entry-url">访问链接</label>
+        <input id="entry-url" name="url" type="text" inputmode="url" maxlength="2048" required autocomplete="off" spellcheck="false" placeholder="https://example.com" aria-describedby="entry-error">
+      </div>
+
+      <div class="field">
+        <label for="entry-category">所属分类</label>
+        <select id="entry-category" name="category" aria-describedby="entry-error">
+          <option value="domestic">国内</option>
+          <option value="overseas">国外</option>
+        </select>
+      </div>
+
+      <p id="entry-error" class="form-error" role="alert" hidden></p>
+
+      <div class="dialog-actions">
+        <button id="cancel-entry" class="secondary-button" type="button">取消</button>
+        <button class="primary-button" type="submit">保存入口</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="delete-dialog" aria-labelledby="delete-dialog-title">
+    <div class="dialog-header">
+      <div>
+        <p class="dialog-eyebrow">删除自定义入口</p>
+        <h2 id="delete-dialog-title">确定删除这个入口？</h2>
+      </div>
+    </div>
+    <p id="delete-message" class="delete-message"></p>
+    <div class="dialog-actions">
+      <button id="cancel-delete" class="secondary-button" type="button">取消</button>
+      <button id="confirm-delete" class="danger-button" type="button">确认删除</button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "AI 官网直达",
+  "version": "1.1.0",
+  "description": "在一个轻量弹出窗中管理并访问常用 AI 官网。",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "打开 AI 官网直达",
+    "default_popup": "popup.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
